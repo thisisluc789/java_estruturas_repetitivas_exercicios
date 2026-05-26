@@ -1,0 +1,35 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "exercicio_3_converter_celcius_farenheit",
+            "request": "launch",
+            "mainClass": "exercicio_3_converter_celcius_farenheit",
+            "projectName": "java_estruturas_repetitivas_exercicios_e9fcce28"
+        },
+        {
+            "type": "java",
+            "name": "exercicio_2_para_todo_inteiro_lido_mostrar_a_soma",
+            "request": "launch",
+            "mainClass": "exercicio_2_para_todo_inteiro_lido_mostrar_a_soma",
+            "projectName": "java_estruturas_repetitivas_exercicios_e9fcce28"
+        },
+        {
+            "type": "java",
+            "name": "exercicio_1_ler_numeros_inteiros_ate_digitar_zero",
+            "request": "launch",
+            "mainClass": "exercicio_1_ler_numeros_inteiros_ate_digitar_zero",
+            "projectName": "java_estruturas_repetitivas_exercicios_e9fcce28"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
